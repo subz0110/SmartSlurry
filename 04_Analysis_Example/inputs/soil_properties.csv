@@ -1,0 +1,6 @@
+﻿layer,top_m,bottom_m,classification,N,gammaUnsat,gammaSat,E_kPa,nu,cRef,phi,psi,K0,source
+1,0,4,"SF, ML, SM",5,19.3,19.5,75000,0.33,0,30,0.0,0.5,"Table 1, Appendix A1; Excel Case1 row 2"
+2,4,15.7,GW,40,21.6,22,352800,0.28,4.9,38,0.0,0.3843385246743417,"Table 1, Appendix A1; Excel Case1 row 3"
+3,15.7,20.3,"GW, SW",35,21.1,21.4,308700,0.28,0,38,0.0,0.3843385246743417,"Table 1, Appendix A1; Excel Case1 row 4"
+4,20.3,24.4,ML,16,19.4,19.7,1600000,0.32,0,32,0.0,0.4700807357667951,"Table 1, Appendix A1; Excel Case1 row 5"
+5,24.4,33,GW,100,22.1,22.3,882000,0.26,9.8,40,0.0,0.35721239031346075,"Table 1, Appendix A1; Excel Case1 row 6"
