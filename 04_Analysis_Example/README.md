@@ -2,7 +2,7 @@
 
 선행자료는 Wu, C.-Y. & Hsu, C.-F. (2023), *Establishment of Localized Utilization Parameters for Numerical Simulation Analysis Applied to Deep Excavations*, Applied Sciences 13, 10127, [DOI](https://doi.org/10.3390/app131810127)이다. Table 1·Appendix A1의 지반자료를 사용했다. 논문 원본·그림은 동봉하지 않았다.
 
-5개 층의 입력 출처, 완료된 native 모델, 0.10 m → 0.01 m 탐색, FS1.5 인접점, 실패 목표의 구분이 한 흐름에 남아 있어 선정했다. **원문 완성벽·버팀보 굴착의 완전 재현이 아니다.** 원문의 벽 두께·시공깊이를 트렌치 폭·깊이로 채택하고, Miao 계열 절차의 가이드·안정액·수위탐색을 결합한 프로젝트 시나리오다. 완성벽·버팀보는 없다.
+5개 층의 입력 출처, 단계별 계산 기록, 0.10 m → 0.01 m 탐색, FS1.5 인접점, 실패 목표의 구분이 한 흐름에 남아 있어 선정했다. **원문 완성벽·버팀보 굴착의 완전 재현이 아니다.** 원문의 벽 두께·시공깊이를 트렌치 폭·깊이로 채택하고, Miao 계열 절차의 가이드·안정액·수위탐색을 결합한 프로젝트 시나리오다. 완성벽·버팀보는 없다.
 
 ## 입력과 가정
 
@@ -38,6 +38,5 @@
 
 `results/FS_adopted.csv`는 12개 채택 계산점, `FS_all_trials.csv`는 coarse 탐색점과 실패 목표까지 포함한 전체 시도이다. 실패 FS는 빈칸이다. `analysis_results.xlsx`에 표·입력·계산이력·그래프가 있고 `interpolation.json`은 보간 피연산자를 기록한다. `checkpoint_public.json`은 원 최종 state의 경로를 제거한 사본이며 재개용 파일이 아니다. `case_summary.docx`는 이 대표 사례만의 새 요약으로 논문 그림이 없다.
 
-최종 `.p2dx`와 `.p2dxdat`는 약3.13 GiB이므로 일반 Git 업로드에서 제외하고 별도 배포한다. **현재 다운로드 링크는 준비 중이다.** 모델 파일을 받으면 `.p2dx`와 같은 이름의 `.p2dxdat` 폴더를 함께 유지해야 한다. 공개 모델 사본은 명령이력·앱 위치 메타데이터를 비식별화했으며 PLAXIS 열기는 미검증이다. 수치 DB와 결과 보존 내역은 `native_sanitization.json`에 기록했다.
 
 첫 실패는 목표부하 미완료다. 물리적 붕괴수위·FS=1 교차는 미확정이다. 가이드 끝 부근의 국부 집중은 후보 단서이며 실패원인이 확정되지 않았다. 마지막10개 선별은 엄밀한 수렴 증명이 아니며 이 FS와 H_risk는 잠정 연구결과다.

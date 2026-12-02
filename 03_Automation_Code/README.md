@@ -24,7 +24,7 @@
 5. 검토 후 `python run_analysis.py --run-name trial_calc --port 10000 --calculate`로 별도 새 모델을 구축하고 계산한다. 구축만 한 모델을 이어 쓰는 진입점은 제공하지 않는다. 전체 계산은 수시간 이상 걸릴 수 있고 기존 실행 시간을 보장하지 않는다.
 6. `python postprocess.py --state runs/trial_calc/Case1/checkpoint.json --out runs/trial_calc/results`로 결과를 정리한다. 실패 단계의 FS는 빈칸으로 남긴다.
 
-중지 요청은 해당 작업 `runs/<작업명>/PAUSE_REQUEST` 파일을 생성한다. 이는 다음 확인 지점에서만 반영되어 진행 중 native 계산을 즉시 끊지 않는다. 긴 계산은 PLAXIS Stop 기능도 확인한다. 공개 진입점은 오류·일시정지 모델의 자동 재개를 제공하지 않는다. 실행이 끝났는지 확인하지 않고 잠금파일을 지우거나 다른 worker를 실행하지 않는다. 완료된 공개 대표 모델의 재계산은 필요하지 않다.
+중지 요청은 해당 작업 `runs/<작업명>/PAUSE_REQUEST` 파일을 생성한다. 이는 다음 확인 지점에서만 반영되어 진행 중 native 계산을 즉시 끊지 않는다. 긴 계산은 PLAXIS Stop 기능도 확인한다. 공개 진입점은 오류·일시정지 모델의 자동 재개를 제공하지 않는다. 실행이 끝났는지 확인하지 않고 잠금파일을 지우거나 다른 worker를 실행하지 않는다. 기존 완료 해석의 기록은 결과 비교 기준으로 사용한다.
 
 ## 알고리즘과 결과 채택
 

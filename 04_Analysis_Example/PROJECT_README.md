@@ -9,7 +9,7 @@ SmartSlurry 졸업설계 프로젝트의 해석 재현과 후속 연구를 위�
 |[01_PLAXIS_Guideline](../01_PLAXIS_Guideline/)|PLAXIS 2D 해석 가이드라인|
 |[02_Validation_Checklist](../02_Validation_Checklist/)|지반 해석 검증 체크리스트|
 |[03_Automation_Code](../03_Automation_Code/)|Python 기반 PLAXIS 해석 자동화 코드와 실행 안내|
-|[04_Analysis_Example](../04_Analysis_Example/)|대표 해석 모델 및 수위별 안전율·위험수위 산정 결과|
+|[04_Analysis_Example](../04_Analysis_Example/)|대표 사례의 입력조건 및 수위별 안전율·위험수위 산정 결과|
 
 ## 활용 방법
 
@@ -26,7 +26,7 @@ SmartSlurry 졸업설계 프로젝트의 해석 재현과 후속 연구를 위�
 - 기존 해석: Windows, PLAXIS 2D 2025.1 계열(Input 2025.1.3.5), PLAXIS Python V3 및 Remote Scripting.
 - 공개자료 후처리: Python 3.12.12, openpyxl 3.1.5, matplotlib 3.8.4. 설치·실행 순서는 자동화 코드 README를 참조한다.
 - PLAXIS 프로그램과 사용권은 별도로 필요하다.
-- 공개용 코드는 구문·오프라인 결과·보간 검증을 수행했다. **공개 수정 코드의 PLAXIS 실행과 비식별화한 모델 사본의 PLAXIS 열기 검증은 미수행**이다.
+- 공개용 코드는 구문·오프라인 결과·보간 검증을 수행했다. **공개 수정 코드의 PLAXIS 실행 검증은 미수행**이다.
 
 ## 대표 사례
 
@@ -34,7 +34,6 @@ Wu와 Hsu(2023)의 지반자료를 적용한 깊이27 m·순폭0.7 m의 안정�
 
 FS=1.5는 GL−0.17 m와 GL−0.18 m의 직접 계산점 사이에 있다. 보간 H_risk는 약 **GL−0.177393 m**, 초기 수위 GL0 m와의 차이는 약 **17.74 cm**이다. 세부 조건과 전체 계산 기록은 대표 사례 README를 참조한다.
 
-모델과 data 폴더는 약3.13 GiB로 일반 Git 업로드 대상에서 분리해 배포해야 한다. 현재 별도 다운로드 링크는 등록되지 않았다. 모델을 사용할 때는 `.p2dx`와 같은 이름의 `.p2dxdat` 폴더를 함께 유지한다.
 
 ## 적용 범위와 한계
 
